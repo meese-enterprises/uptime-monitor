@@ -13,7 +13,7 @@
     "time": 454,
     "timeDay": 164,
     "timeWeek": 282,
-    "timeMonth": 314,
+    "timeMonth": 318,
     "timeYear": 448,
     "dailyMinutesDown": {
       "2026-02-01": 26,
@@ -31,19 +31,18 @@
     "url": "https://aaronmeese.com",
     "icon": "https://github.com/meeseOS/meeseOS/blob/master/website/src/client/favicon.png",
     "slug": "meese-os",
-    "status": "up",
+    "status": "down",
     "uptime": "97.92%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "67.89%",
-    "uptimeYear": "90.50%",
+    "uptimeMonth": "68.47%",
+    "uptimeYear": "90.51%",
     "time": 3876,
-    "timeDay": 393,
-    "timeWeek": 296,
-    "timeMonth": 212,
-    "timeYear": 3769,
+    "timeDay": 226,
+    "timeWeek": 269,
+    "timeMonth": 211,
+    "timeYear": 3763,
     "dailyMinutesDown": {
-      "2026-01-01": 29,
       "2026-01-03": 227,
       "2026-01-04": 47,
       "2026-01-08": 39,
@@ -119,7 +118,8 @@
       "2026-11-13": 1440,
       "2026-11-12": 1440,
       "2026-11-11": 1440,
-      "2026-11-10": 405
+      "2026-11-10": 405,
+      "2026-12-20": 0
     }
   }
 ]
