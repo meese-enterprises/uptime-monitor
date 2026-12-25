@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
-    "time": 455,
-    "timeDay": 72,
-    "timeWeek": 277,
-    "timeMonth": 319,
+    "time": 456,
+    "timeDay": 314,
+    "timeWeek": 264,
+    "timeMonth": 320,
     "timeYear": 449,
     "dailyMinutesDown": {
       "2026-02-01": 26,
@@ -32,16 +32,16 @@
     "icon": "https://github.com/meeseOS/meeseOS/blob/master/website/src/client/favicon.png",
     "slug": "meese-os",
     "status": "down",
-    "uptime": "97.70%",
-    "uptimeDay": "24.27%",
-    "uptimeWeek": "48.07%",
+    "uptime": "97.65%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "33.99%",
     "uptimeMonth": "69.27%",
-    "uptimeYear": "89.52%",
-    "time": 3873,
-    "timeDay": 185,
-    "timeWeek": 184,
+    "uptimeYear": "89.25%",
+    "time": 3872,
+    "timeDay": 35,
+    "timeWeek": 154,
     "timeMonth": 210,
-    "timeYear": 3714,
+    "timeYear": 3695,
     "dailyMinutesDown": {
       "2026-01-03": 208,
       "2026-01-04": 47,
@@ -123,7 +123,8 @@
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 991,
-      "2026-12-24": 94
+      "2026-12-25": 252,
+      "2026-12-24": 1261
     }
   }
 ]
